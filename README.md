@@ -4,6 +4,7 @@
 
 **Operating Systems · Lab 5 exercises in C on Ubuntu Linux**
 
+[![build](https://github.com/yomnaElmenawy/CSE-233-Operating-System-Assignment2/actions/workflows/build.yml/badge.svg)](https://github.com/yomnaElmenawy/CSE-233-Operating-System-Assignment2/actions/workflows/build.yml)
 [![C](https://img.shields.io/badge/C-C99-A8B9CC?style=flat-square&logo=c&logoColor=black)](#)
 [![GCC](https://img.shields.io/badge/GCC-build-orange?style=flat-square)](#)
 [![Linux](https://img.shields.io/badge/Ubuntu-Linux-E95420?style=flat-square&logo=ubuntu&logoColor=white)](#)
