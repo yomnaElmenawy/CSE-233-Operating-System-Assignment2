@@ -1,0 +1,13 @@
+# Compiled programs
+process_creation
+linker_example
+loader_example
+output_program
+simple_program
+*.o
+*.out
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
